@@ -147,6 +147,14 @@ See [docs/quant-signals.md](docs/quant-signals.md).
 
 A slightly fuller write-up is in [docs/lessons.md](docs/lessons.md).
 
+## Built with Grok Build
+
+The filing intake that feeds this desk, and one side project, were built or improved with [Grok Build](https://grok.com), xAI's cloud coding agent. FolioForge downloads company filings (56-1 / One Report, MD&A, financial statements, Opportunity Day presentations) into a local inbox. A paired PDF pipeline then converts Thai-language documents to Markdown, HTML, and JSON, using text-layer extraction where it is clean and OCR (including Tesseract) where it is not, so the bots can read the filings.
+
+A separate Grok Build app, **นับจาน Midori**, counts Katsu Midori conveyor-sushi plates and tallies the bill. That repository, and the filing tools above, are private, so they are described rather than linked.
+
+The full list of sessions, stacks, and what could not be verified is in [docs/grok-build-projects.md](docs/grok-build-projects.md).
+
 ## What's not in this repository
 
 This is a public description of a live desk. It deliberately omits holdings, orders, target prices, client information, P&L, ticker lists, backtest statistics, internal documents, and any Drive or spreadsheet identifiers.
