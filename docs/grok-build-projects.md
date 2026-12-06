@@ -1,6 +1,6 @@
 # Built with Grok Build
 
-[Grok Build](https://grok.com) is xAI's cloud coding agent. Several tools that feed the SET desk — and one side project — were built or improved in Grok Build sessions. Most of that code lives in private repositories. This page describes the work; it links a repository only when that repository is public.
+[Grok Build](https://grok.com) is xAI's cloud coding agent. Several tools that feed the SET desk — and two side apps — were built or improved in Grok Build sessions. Most of that code lives in private repositories. This page describes the work; it links a repository only when that repository is public.
 
 ## Filing intake and conversion
 
@@ -38,12 +38,18 @@ These sessions produced pull requests on the private converter repository, so th
 - **Investment research data storage.** Listed as a Grok Build project. No repository with that exact name was found, and nearby research-storage work was not verified as the product of that session.
 - **Github ส่วนตัว สาธารณะ / Repo ทั้งหมด.** Housekeeping sessions to review which repositories should be private or public. No dedicated code repository was found.
 
-## นับจาน Midori (Katsu Midori plate counter) — private repo
+## กาลทัศน์ (Kalathat, "a view of time") — private prototype
 
-A Grok Build web app for counting conveyor-sushi plates at Katsu Midori and tallying the bill. The user taps plate colors and patterns; the app computes the total, adds VAT, can split a bill, and keeps a meal history (on the device, or synced when signed in).
+A history research app built in Grok Build mode. For any historical event it produces a Thai-language "archive sheet" covering four dimensions — economy, society, politics, and technology — plus an overview, a timeline, and sources.
 
-Stack: TypeScript, React, Vite, TanStack Router, and Tailwind CSS, with optional account sync. The project files include the Grok Build sandbox contract, so this was built as a Grok Build app. The repository is private. A public live URL was not verified at the time of writing.
+Work started on Thai history (Sukhothai, Ayutthaya, Rama V, and 1932) and then widened to world history (the Roman Empire, the French Revolution, the Industrial Revolution, the Mali Empire, the Silk Road, and the Meiji era).
 
-## กาลทัศน์ (Kalathat)
+The app has a featured library and can research a new topic on demand with a Grok model, showing a progress bar. Results are cached locally in the browser (localStorage) so a topic can be reopened instantly. A read-aloud mode offers voice choice, speed control, and sentence highlighting. An archive sheet can be exported to Markdown for Obsidian, saved through a location picker or the iPad share sheet, or sent to Google Drive. The layout is built for phones and iPad.
 
-A Thai-named project the owner asked to include. A source repository was not found under names such as kalathat, kaltat, or timeline in the GitHub account (public and private), or in the Cursor Origin namespace that was checked. No purpose, stack, or live URL can be described from those sources.
+Tech: an SSR React app with file-based routing on a Node server. After timeouts on a longer-running model, the app was switched to a faster Grok model. There is no authentication or database yet. Status: private prototype. No public link.
+
+## Midori Tally (นับจาน Midori) — private, unpublished
+
+A Grok Build React app in the style of a POS dish counter for conveyor-belt sushi, built for Katsu Midori. It has twelve plate colors priced from 40 to 180 THB. The user taps plates to tally a bill, with undo, clear, settings, and a view-bill screen. The bill can be split, and a 10% service charge can be applied. A Menu POS mode supports menus from other chains.
+
+The project files also include VAT in the tally, a meal-history view, TypeScript, Vite, TanStack Router, and Tailwind CSS. They include the Grok Build sandbox contract, so this was built as a Grok Build app. Status: private and unpublished. No public link.
